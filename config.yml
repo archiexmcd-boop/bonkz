@@ -1,0 +1,16 @@
+lobby:
+  world: world
+  x: 0.5
+  y: 100
+  z: 0.5
+arena:
+  center-x: 80
+  center-y: 90
+  center-z: 0
+  radius: 14
+game:
+  min-players: 2
+  countdown-seconds: 10
+  round-seconds: 180
+  knockback-horizontal: 1.45
+  knockback-vertical: 0.55

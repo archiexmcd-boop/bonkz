@@ -1,0 +1,13 @@
+name: BONKReplica
+version: 1.0.0
+main: dev.bonk.replica.BONKReplica
+api-version: '26.3'
+author: BONKReplica
+description: BONK-style lobby, practice course, menus and knockback arena in one plugin.
+commands:
+  bonk:
+    description: BONKReplica main command
+    usage: /bonk [join|play|practice|setlobby|build|reload]
+permissions:
+  bonk.admin:
+    default: op
